@@ -1,0 +1,13 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1c2333;background:#f5f8fa;line-height:1.6}
+a{color:#0b6e78}header.hero{background:linear-gradient(135deg,#063b4a,#0b6e78);color:#fff;padding:56px 24px}
+.w,main{max-width:1080px;margin:0 auto}.hero h1{margin:0 0 10px;font-size:2.2rem;line-height:1.2}.hero p{margin:4px 0;opacity:.92}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.facts span{background:rgba(255,255,255,.14);padding:6px 14px;border-radius:99px;font-size:.92rem}
+.cta{display:inline-block;background:#ffb703;color:#1c2333;font-weight:600;padding:12px 22px;border-radius:8px;text-decoration:none;margin-top:22px}
+main{padding:24px}h2{margin:40px 0 12px;font-size:1.4rem;color:#063b4a}h3{margin:0 0 6px;font-size:1.05rem;color:#063b4a}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #dde6ea;border-radius:10px;padding:18px;text-decoration:none;color:inherit;display:block}
+a.card:hover{border-color:#0b6e78}.card p{margin:0;font-size:.93rem;color:#46525e}
+.day{background:#fff;border:1px solid #dde6ea;border-radius:10px;padding:18px 22px;margin-bottom:14px}.day ul{margin:8px 0 0;padding-left:20px}
+.faq h3{margin-top:18px}.faq p{margin:4px 0 0}.note{font-size:.85rem;color:#5d6873;border-left:3px solid #dde6ea;padding-left:12px}
+nav.crumb{font-size:.9rem;margin-bottom:12px}nav.crumb a{color:#bfe6ea}
+footer{max-width:1080px;margin:0 auto;padding:28px 24px;font-size:.82rem;color:#5d6873}
